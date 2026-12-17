@@ -1,5 +1,16 @@
 // Breakout.cpp : Breakout (1976)
 
+/*
+sound effect credit
+
+// Starting Sound Effect
+8-Bit Arcade Video Game Start Sound Effect, Gun Reload and Jump !! by FartBiscuit1700 -- https://freesound.org/s/368691/ -- License: Creative Commons 0
+
+// Brick Destroy Sound Effect
+SFX_ext_brick throw_ 242031 Wian Heyns_OWsfx by vreemdemens -- https://freesound.org/s/765772/ -- License: Attribution NonCommercial 4.0
+
+*/
+
 
 //includes
 #include <iostream>
@@ -255,16 +266,16 @@ int main()
     float basePaddleWidth = PADDLE_WIDTH;   // changes on lvl 2
 
     SoundBuffer popBuffer;                                    // reminder to find a different sound for these
-    if (!popBuffer.loadFromFile("Audio/balloonpop.ogg")) {
-        cout << "could not load balloonpop.ogg" << endl;
+    if (!popBuffer.loadFromFile("Audio/brickBreak.wav")) {
+        cout << "could not load brickBreak.wav" << endl;
         exit(5);
     }
     Sound popSound;
     popSound.setBuffer(popBuffer);
 
     Music music;
-    if (!music.openFromFile("Audio/circus.ogg")) {
-        cout << "Failed to load circus.ogg ";
+    if (!music.openFromFile("Audio/gameStart.wav")) {
+        cout << "Failed to load gameStart.wav ";
         exit(6);
     }
     music.play();
