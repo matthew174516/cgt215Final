@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\..\Downloads\BallooonBuster_complete.cpp">
+    <ClCompile Include="cgt215Final.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
